@@ -16,3 +16,7 @@ This repository follows my progress from understanding the basics to building sm
 Learn a concept, write the code, test it on hardware, and build on what works.
 
 Experiments, source code, and learning notes will be added as I progress.
+
+## Experiments
+
+- [Experiment 01 — STM32 Basics](experiment-01/) — Learning GPIO, LED control, and reading the onboard USER button.
