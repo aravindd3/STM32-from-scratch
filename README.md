@@ -20,3 +20,4 @@ Experiments, source code, and learning notes will be added as I progress.
 ## Experiments
 
 - [Experiment 01 — STM32 Basics](experiment-01/) — Learning GPIO, LED control, and reading the onboard USER button.
+-  [Experiment 02 — Button Toggle and Debouncing](experiment-02/) — Edge detection and one LED toggle per press.
